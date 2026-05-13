@@ -1,0 +1,1 @@
+End-to-end test automation framework for a banking application using Selenium WebDriver and Java. Automates key flows like login, beneficiary addition, account opening, and fund transfers (own bank, other bank, bKash). Uses Excel-based data-driven testing to run multiple scenarios efficiently
